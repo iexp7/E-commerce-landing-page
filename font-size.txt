@@ -1,0 +1,20 @@
+Dispaly Font Size
+1. 5.625rem * 90px
+2. 4.065rem * 65px
+3. 3.75rem * 60px
+4. 3.625rem * 58px
+5. 3.375rem * 54px
+6. 2.75rem * 44px
+7. 2.5rem * 40px
+8. 2.25rem * 36px
+
+
+
+/*Headings Font Size*/
+$font-size-base = 1rem = 16px
+$h1-font-size = 1.875rem = 30px
+$h2-font-size = 1.75rem = 28px
+$h3-font-size = 1.5rem = 24px
+$h4-font-size = 1.25rem = 20px
+$h5-font-size = 1.125rem = 18px
+$h6-font-size = 1rem = 16px
