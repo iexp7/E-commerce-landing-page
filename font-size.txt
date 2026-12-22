@@ -9,7 +9,6 @@ Dispaly Font Size
 8. 2.25rem * 36px
 
 
-
 /*Headings Font Size*/
 $font-size-base = 1rem = 16px
 $h1-font-size = 1.875rem = 30px

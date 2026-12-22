@@ -1,237 +1,104 @@
-//Icon Circle Size
-.circle-size {
-    width: 40px;
-    height: 40px;
-}
-//Button Hover
-.btn-hover:hover {
-    color: #4691F2;
-}
-.top-icon {
-    width: 18px;
-    height: 18px;
-    object-fit: contain;
-}
-.circle-icon {
-    width: 30px;
-    height: 30px;
-    flex-shrink: 0;
-}
-//Icon Size
-.icon-size {
-    width: 14px;
-    height: 14px;
-}
-//Header/Top Icon Size
-.facebook-icon {
-    width: 8px;
-}
-.tyt-icon {
-    width: 15px;
-}
-//Img Size 
-.map-img {
-    height: 300px;
-}
+.circle-size { width: 40px; height: 40px; }
+html, body { overflow-x: clip; }
+.btn-hover:hover { color: $primary; }
+.top-icon { width: 18px; height: 18px; object-fit: contain; }
+.circle-icon { width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.icon-size { width: 14px; height: 14px; }
+.facebook-icon { width: 8px; }
+.tyt-icon { width: 15px; }
+.map-img { height: 300px; }
+.sunview-img { height: 231px; object-fit: cover; }
+.mountain-img { height: 400px; }
+.text-placeholder::placeholder { color: $bg-black; }
+.text-placeholder, .search-control, .form-select { background-color: $white; color: $bg-black; }
+.nav-search { padding: 0; background-color: $white; cursor: pointer; }
+.nav-search:hover, .nav-search:focus-visible { background-color: rgba($primary, .12); }
+.map-ocean-img { border-radius: 50% / 30%; }
+.text-medium-gray, .booking-confirmation { color: $text-medium-gray; }
+.text-medium-black { color: $text-medium-black; }
+.background-gradiant { background: linear-gradient($gradient-start, $white); }
+.search-panel { --bs-gutter-y: 1rem; padding-block: 1rem !important; }
+.location-primary { width: 16px; height: 16px; }
+.primary-rotate-left { transform: rotate(180deg); }
+.hotel-icon { width: 50px; height: 50px; }
+.rooms-icon { width: 40px; height: 40px; }
+.circle-container { width: 170px; height: 170px; }
+.image-left-space { margin-left: 4.5rem; }
+.full-image-height { height: 500px; }
+.text-padding { top: 20%; }
+.waterfall-button { top: 80%; }
+.search-control::placeholder { color: $primary; font-weight: 600; }
+.top-border-set { clip-path: polygon(5% 0%, 100% 0%, 100% 100%, 0% 100%); }
+.top-border-set-primary { clip-path: polygon(0% 0%, 100% 0%, 95% 100%, 0% 100%); margin-right: -3%; z-index: 1; }
+.top-border-set, .top-border-set-primary { padding-block: .125rem !important; align-items: center; }
+.gradiant-block, .gradiant-block-travels-say { background: linear-gradient($primary, $white); width: 130px; height: 740px; }
+.gradiant-block { transform: rotate(-45deg); bottom: 95px; left: 12px; z-index: -1; }
+.gradiant-block-right { background: linear-gradient($primary, $white); width: 130px; height: 740px; transform: rotate(35deg); top: 50px; bottom: 10px; right: 12px; }
+.gradiant-block-right-4 { width: 130px; height: 340px; background: linear-gradient($primary, $white); transform: rotate(52deg); top: -40px; right: -55px; z-index: -1; }
+.gradiant-block-travels-say { transform: rotate(-45deg); bottom: -30px; left: 12px; z-index: -1; }
+.box-left-right { padding-right: 70px; }
+.font-corinthia { font-family: $font-family-corinthia; }
+.stats-card img { width: 65px; height: 65px; }
+.party-row { padding-left: 80px; padding-right: 0; }
+.party-img { height: 250px; }
+.box-left-right-padding { padding-left: 75px; }
+.overlap-spacing-primary { transform: translateY(50%); }
+.footer-space { padding-top: 150px; padding-bottom: 48px; }
 
-.sunview-img {
-    height: 231px;
-    object-fit: cover;
-}
-
-.mountain-img {
-    height: 400px;
-}
-//Placeholder Control 
-.text-placeholder::placeholder {
-    color: black;
-}
-//Map Ocean Image Rounded
-.map-ocean-img {
-    border-radius: 50% / 30%;
-}
-//Paragraph Text Medium Gray
-.text-medium-gray {
-    color: #6C6C6C;
-}
-//Paragraph Text Medium Black
-.text-medium-black {
-    color: #1A1313;
-}
-//bg-grdiant/linear-gradiant
-.background-gradiant {
-    background: linear-gradient(rgb(234, 242, 255), white);
-}
-//location-icon-size(card)
-.location-primary {
-    width: 16px;
-    height: 16px;
-}
-//Arrow Icon Primary Rotate
-.primary-rotate-left {
-    transform: rotate(180deg);
-}
-.hotel-icon {
-    width: 50px;
-    height: 50px;
-}
-.rooms-icon {
-    width: 40px;
-    height: 40px;
-}
-// .headings-font-family {
-//     font-family: "Space Grotesk", sans-serif;;
-// }
-//Circle Container
-.circle-container {
-    width: 170px;
-    height: 170px;
-}
-//Image Left Space
-.image-left-space {
-    margin-left: 4.5rem;
-}
-//Full Image Height Water Fall
-.full-image-height {
-    height: 500px;
-}
-.text-padding {
-    top: 20%;
-}
-.waterfall-button {
-    top: 80%;
-}
-.search-control::placeholder {
-    color: #4691F2;
-    font-weight: 600;
-}
-.top-border-set {
-    clip-path: polygon(5% 0%, 100% 0%, 100% 100%, 0% 100%);
-}
-.top-border-set-primary {
-    clip-path: polygon(0% 0%, 100% 0%, 95% 100%, 0% 100%);
-    margin-right: -3%;
-    z-index: 1;
-}
-//Gradiant Side block
-.gradiant-block {
-    background: linear-gradient($primary, white);
-    width: 130px;
-    height: 740px;
-    transform: rotate(-45deg);
-    bottom: 95px;
-    left: 12px;
-    z-index: -1;
-}
-.gradiant-block-right {
-    background: linear-gradient($primary, white);
-    width: 130px;
-    height: 740px;
-    transform: rotate(35deg);
-    top: 50px;
-    bottom: 10px;
-    right: 12px;
-}
-.gradiant-block-right-4 {
-    width: 130px;
-    height: 340px;
-    background: linear-gradient($primary, white);
-    transform: rotate(52deg);
-    top: -40px;
-    right: -55px;
-    z-index: -1;
-}
-.gradiant-block-travels-say{
-     background: linear-gradient($primary, white);
-    width: 130px;
-    height: 740px;
-    transform: rotate(-45deg);
-    bottom: -30px;
-    left: 12px;
-    z-index: -1;
-}
-//Top Block Content
-.box-left-right{
-   padding-right: 70px;
-}
-//Font Family Corinthia
-.font-corinthia {
-  font-family: $font-family-corinthia;
-}
-//Party Section
-.stats-card img {
-    width: 65px;
-    height: 65px;
-}
-.party-row {
-    padding-left: 80px;
-    padding-right: 0;
-}
-.party-img {
-    height: 250px;
-}
-//media-quary/mobile-size
-
-
-
-
-.box-left-right-padding{
-    padding-left: 75px;
-}
-
-
-
-
-
-.overlap-spacing-primary{
-    transform: translateY(50%);
-}
-.footer-space {
-    padding-top: 150px;
-    padding-bottom: 48px;
-}
+.hotel-card { height: 100%; }
+.hotel-card > .card-img-top, .blog-card > .card-img-top { aspect-ratio: 4 / 3; object-fit: cover; }
+.hotel-card .card-body, .blog-card .card-body { display: flex; flex-direction: column; }
+.hotel-card .hotel-facts { margin-top: auto; }
+.hotel-card .card-body > .d-flex:last-child { margin-top: .75rem; }
+.footer-space .row-cols-2 img { aspect-ratio: 1; object-fit: cover; }
+.hotel-facts { flex-wrap: wrap; }
+.hotel-action { border: 0; cursor: pointer; }
+.carousel-controls { width: fit-content; margin: 2rem auto 0; padding: .35rem .65rem; display: flex; align-items: center; gap: .75rem; border-radius: 999px; box-shadow: 0 .5rem 1rem rgba($bg-black, .12); }
+.carousel-controls button { width: 2.5rem; height: 2.5rem; padding: 0; display: grid; place-items: center; border: 0; border-radius: 50%; background: transparent; cursor: pointer; }
+.carousel-controls button:hover, .carousel-controls button:focus-visible { background: rgba($primary, .12); }
+.carousel-controls img { width: 1rem; height: 1rem; }
+.booking-dialog { width: min(32rem, calc(100% - 2rem)); max-height: 90vh; padding: 2rem; overflow-y: auto; border: 0; border-radius: .75rem; }
+.booking-dialog::backdrop { background: rgba($bg-black, .55); }
+.booking-dialog form { display: grid; gap: 1rem; }
+.booking-dialog label { display: grid; gap: .35rem; }
+.booking-dialog input, .booking-dialog select { min-height: 2.75rem; padding: .5rem; border: 1px solid $primary; border-radius: .375rem; }
+.booking-dialog .dialog-close { width: 2rem; height: 2rem; margin-left: auto; display: block; border: 0; background: transparent; font-size: 1.5rem; }
+.search-results, .newsletter-feedback { min-height: 1.25rem; }
+.blog-card details summary { width: fit-content; color: $primary; cursor: pointer; font-weight: 700; }
+.cta-overlay { width: min(90%, 54rem); display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.cta-overlay h2, .cta-overlay p { margin: 0; }
+.cta-overlay p { max-width: 46rem; }
+.cta-overlay .waterfall-button { position: static !important; transform: none !important; }
 
 @media (max-width: 767px) {
-    .image-left-space {
-        margin-left: 0;
-    }
-    .party-row {
-        padding-left: 15px;
-    }
-    .party-img {
-        height: 180px;
-    }
-    .font-sm{
-        font-size: 13px;
-    }
-    .search-control::placeholder {
-        color: #4691F2;
-        font-weight: 600;
-        font-size: 12px;
-    }
-    .primary-block-button{
-        font-size: 12px;
-    }
-    .overlap-spacing-primary{
-    transform: translateY(20%);
-    }
-    .top-border-set {
-        clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
-    }
-    .top-border-set-primary {
-        clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
-    }
-    .box-left-right{
-        padding-right: 30px;
-    }
-    .box-left-right-padding{
-        padding-left: 12px;
-        
-    }
-    .text-placeholder::placeholder {
-        color: black;
-        font-size: 13px;
-    }
+    .image-left-space { margin-left: 0; }
+    .party-row { padding-left: 15px; }
+    .party-img { height: 180px; }
+    .font-sm { font-size: 13px; }
+    .search-control::placeholder { color: $primary; font-weight: 600; font-size: 12px; }
+    .primary-block-button { font-size: 12px; }
+    .overlap-spacing-primary { transform: translateY(20%); }
+    .top-border-set, .top-border-set-primary { clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%); }
+    .box-left-right { padding-right: 30px; }
+    .box-left-right-padding { padding-left: 12px; }
+    .text-placeholder::placeholder { color: $bg-black; font-size: 13px; }
+    .map-img { height: 15rem; }
+    .sunview-img { height: 11rem; }
+    .mountain-img { height: 26.5rem; }
+    .circle-container { width: 7rem; height: 7rem; }
+    .full-image-height { height: 27rem; }
+    .cta-overlay { gap: .75rem; }
+    .cta-overlay h2 { font-size: clamp(1.5rem, 7vw, 2.25rem); }
+    .cta-overlay p { font-size: .8rem; line-height: 1.5; }
+    .party-section h2 { padding-inline: .75rem; }
+    .footer-space { padding-top: 6rem; padding-bottom: 2rem; }
 }
 
-
+@media (max-width: 575px) {
+    #venue-search > .row { border-radius: 1rem !important; }
+    .map-img { height: 12rem; }
+    .sunview-img { height: 9rem; }
+    .mountain-img { height: 21rem; }
+    .hotel-facts { align-items: flex-start !important; flex-direction: column; }
+    .booking-dialog { padding: 1.25rem; }
+}

@@ -4,7 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Travelsy Bootstrap Project</title>
+  <meta name="description" content="Discover welcoming stays, memorable destinations and thoughtful travel inspiration with Travelsy.">
+  <title>Travelsy | Find Your Next Stay</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -14,7 +15,7 @@
 </head>
 
 <body>
-  <header>
+  <header id="home">
     <div class="container-fluid">
       <div class="row">
         <div class="col top-border-set-primary bg-primary text-white py-1 d-flex gap-2 flex-wrap box-left-right-padding">
@@ -25,14 +26,15 @@
           <div>
             <span class="fs-6 font-family-sans-serif"><img src="./image/email-icon.svg" class="top-icon"
                 alt="email-icon">
-              example@gamil.com</span>
+              example@gmail.com</span>
           </div>
-        </div>
+        </div> 
         <div class="col bg-black gap-1 text-white py-1 d-flex justify-content-end top-border-set box-left-right">
           <span class="bg-white text-center rounded-circle border-white circle-icon">
             <img src="./image/login-icon.svg" class="icon-size" alt="login icon">
           </span>
-          <span class="font-family-sans-serif">Login/Register | </span>
+          <a href="#contact" class="font-family-sans-serif text-white text-decoration-none">Login/Register</a>
+          <span aria-hidden="true">|</span>
           <span class="bg-white text-center rounded-circle border-white circle-icon"><img
               src="./image/facebook-icon.svg" class="facebook-icon" alt="facebook icon"></span>
           <span class="bg-white text-center rounded-circle border-white circle-icon"><img src="./image/twitter-icon.svg"
@@ -46,7 +48,7 @@
     </div>
     <nav class="navbar navbar-expand-lg">
       <div class="container">
-        <a href="#" class="navbar-brand">
+        <a href="#home" class="navbar-brand">
           <h1 class="text-primary headings-font-family fw-bold">Travel<span class="text-black">sy</span></h1>
         </a>
         <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav-content"
@@ -55,39 +57,37 @@
         </button>
         <div class="collapse navbar-collapse justify-content-center" id="nav-content">
           <div class="navbar-nav ms-auto gap-1">
-            <a href="#" class="nav-link btn-hover fw-bold">Home</a>
-            <a href="#" class="nav-link btn-hover fw-bold">About Us</a>
-            <a href="#" class="nav-link btn-hover fw-bold">Hot A Venue</a>
-            <a href="#" class="nav-link btn-hover fw-bold">Hotels</a>
-            <a href="#" class="nav-link btn-hover fw-bold">Blog</a>
-            <span
-              class="rounded-circle border border-2 border-primary d-flex justify-content-center align-items-center circle-size"><img
-                src="./image/search-icon.svg" width="18" alt="search-icon"></span>
-            <button type="button"
-              class="btn btn-primary text-white rounded rounded-pill px-3 font-family-sans-serif py-1 fw-bolder">Contact
+            <a href="#home" class="nav-link btn-hover fw-bold">Home</a>
+            <a href="#about" class="nav-link btn-hover fw-bold">About Us</a>
+            <a href="#party" class="nav-link btn-hover fw-bold">Host A Venue</a>
+            <a href="#hotels" class="nav-link btn-hover fw-bold">Hotels</a>
+            <a href="#blog" class="nav-link btn-hover fw-bold">Blog</a>
+            <button type="button" class="nav-search rounded-circle border border-2 border-primary d-flex justify-content-center align-items-center circle-size" aria-label="Go to hotel search">
+              <img src="./image/search-icon.svg" width="18" alt="">
+            </button>
+            <a href="#contact"
+              class="btn btn-primary text-white text-decoration-none rounded rounded-pill px-3 font-family-sans-serif py-1 fw-bolder">Contact
               Us
-              <img src="./image/call-icon.svg" class="text-center top-icon" alt="call icon"></button>
+              <img src="./image/call-icon.svg" class="text-center top-icon" alt=""></a>
           </div>
         </div>
       </div>
     </nav>
   </header>
   <main>
-    <section>
+    <section aria-labelledby="hero-title">
       <div class="container">
         <div class="row align-items-center pb-3">
           <div class="col-12 col-lg-6">
             <p class="h3 fw-bold font-corinthia text-primary">Relax & Enjoy the Vacation</p>
-            <h2 class="display-4 headings-font-family fw-bold">Choose <span class="text-primary">Travelsy</span>
+            <h2 id="hero-title" class="display-4 headings-font-family fw-bold">Choose <span class="text-primary">Travelsy</span>
               To<br>Book Your Hotel</h2>
-            <p class="font-family-sans-serif">Lorem ipsum dolor sit amet consectetur. Hac consequat hac arcu
-              sed.<br>Lectus ante ut in mattis ornare
-              commodo nisi. Tortor tincidunt fames<br>quam fusce convallis eget pulvinar.</p>
-            <button type="button"
+            <p class="font-family-sans-serif">Find a welcoming place to stay, then make the most of every moment along the way.</p>
+            <a href="#venue-search"
               class="rounded-pill btn btn-primary text-white mb-1 py-1 px-2 text-nowrap fw-bolder font-family-sans-serif">Make
               Reservation
-              <img src="./image/bag.svg" alt="bag-icon">
-            </button>
+              <img src="./image/bag.svg" alt="">
+            </a>
           </div>
           <div class="col-12 col-lg-6">
             <div class="row align-items-center position-relative gx-1">
@@ -113,36 +113,41 @@
         </div>
       </div>
     </section>
-    <section>
+    <section aria-label="Search for a place to stay">
       <div class="container pb-3">
-        <form action="#">
+        <form id="venue-search" novalidate>
           <div
-            class="row row-cols-2 row-cols-md-4 row-gap-1 row-cols-lg-4  border rounded-pill border-1 border-black-subtle p-4">
+            class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 border rounded-pill border-1 border-black-subtle p-4 search-panel">
             <div class="col">
-              <input
-                class="from-control ps-1 w-100 rounded-pill border-primary border border-1 py-1 text-placeholder fw-bold"
-                type="text" placeholder="Type Of Venue*">
+              <label class="visually-hidden" for="venue-type">Type of venue</label>
+              <select id="venue-type" name="venue" class="form-select w-100 rounded-pill border-primary py-1 fw-bold">
+                <option value="all">Any Type Of Stay</option>
+                <option value="hotel">Hotels</option>
+                <option value="beach">Beach Stays</option>
+                <option value="mountain">Mountain Stays</option>
+              </select>
             </div>
             <div class="col">
-              <input
-                class="from-control ps-1 rounded-pill w-100 border-primary border border-1 py-1 text-placeholder fw-bold"
-                type="text" placeholder="Pick A Date*">
+              <label class="visually-hidden" for="travel-date">Travel date</label>
+              <input id="travel-date" name="date" class="form-control ps-2 rounded-pill w-100 border-primary py-1 text-placeholder fw-bold"
+                type="date">
             </div>
             <div class="col">
-              <input
-                class="from-control ps-1 rounded-pill w-100 border-primary border border-1 py-1 text-placeholder fw-bold"
-                type="text" placeholder="Zip Code*">
+              <label class="visually-hidden" for="zip-code">ZIP or postal code</label>
+              <input id="zip-code" name="zip" class="form-control ps-2 rounded-pill w-100 border-primary py-1 text-placeholder fw-bold"
+                type="text" inputmode="numeric" autocomplete="postal-code" maxlength="10" placeholder="ZIP / Postal Code">
             </div>
             <div class="col">
               <button
                 class="rounded-pill text-white bg-primary border w-100 border-primary py-1 fw-bold font-family-sans-serif"
-                type="button">Search <img src="./image/arrow-icon.svg" alt="arrow icon"></button>
+                type="submit">Search <img src="./image/arrow-icon.svg" alt=""></button>
             </div>
           </div>
+          <p id="search-results" class="search-results text-medium-gray small mt-2 mb-0" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
-    <section>
+    <section id="about" aria-labelledby="about-title">
       <div class="position-relative pb-3">
         <div class="container">
           <div class="row row-cols-2">
@@ -157,8 +162,7 @@
                   <div class="d-flex flex-column gap-3 h-100">
                     <img src="./image/accet.png" class="w-100 h-50" alt="bag tree">
                     <img src="./image/ocean-human.jpg"
-                      class="w-100 h-50 map-ocean-img border border-1 border-black-subtle p-1" alt="
-                  ocean human">
+                      class="w-100 h-50 map-ocean-img border border-1 border-black-subtle p-1" alt="A traveler taking in an ocean view">
                   </div>
                 </div>
               </div>
@@ -168,84 +172,64 @@
               </div>
               <div>
                 <p class="h3 fw-bold text-primary font-corinthia">Get About Us</p>
-                <h2 class="pb-2 fw-bold display-5">More About Travelsy</h2>
-                <p class="font-family-sans-serif">Amet cursus sit amet dictum. At erat pellentesque adipiscing commodo.
-                  Sit amet volutpat consequat
-                  mauris nunc congue nisi vitae suscipit. In arcu cursus euismod quis viverra nibh cras pulvinar.
-                  Vulputate eu sceler felis imperdiet proin fermentum. Arcu vitae elementum curabitur vitae nunc sed
-                  velit.</p>
-                <p class="font-family-sans-serif">Rutrum quisque non tellus orci ac. Varius vel pharetra vel turpis nunc
-                  eget lorem dolor sed.
-                  Interdum posuere lorem ipsum dolor sit. Egestas maecenas pharetra convallis posuere morbi.</p>
+                <h2 id="about-title" class="pb-2 fw-bold display-5">More About Travelsy</h2>
+                <p class="font-family-sans-serif">We bring thoughtfully selected stays and memorable experiences together, so planning your next trip feels simple from the very first search.</p>
+                <p class="font-family-sans-serif">Whether you are dreaming of a quiet beach, a mountain escape or a weekend in the city, our travel team is here to help you find a place that feels right.</p>
                 <div class="pb-1">
                   <p class="w-100 font-family-sans-serif h4 font-sm"><img src="./image/right-bold-icon.svg" class="me-1"
-                      alt="bold icon">Donec adipiscing
-                    tristique risus nec feugiat
-                    in</p>
+                      alt="">Carefully selected places to stay</p>
                   <p class="w-100 font-family-sans-serif h4 font-sm"><img src="./image/right-bold-icon.svg" class="me-1"
-                      alt="bold icon">Donec adipiscing
-                    tristique risus nec feugiat
-                    in</p>
+                      alt="">Helpful advice from real travel people</p>
                   <p class="w-100 font-family-sans-serif h4 font-sm"><img src="./image/right-bold-icon.svg" class="me-1"
-                      alt="bold icon">Donec adipiscing
-                    tristique risus nec feugiat
-                    in</p>
+                      alt="">Options for every kind of getaway</p>
                 </div>
-                <button type="button" class="text-white rounded-pill py-1 px-2 bg-primary border fw-bold">Read More <img
-                    src="./image/arrow-icon.svg" alt="arrow icon"></button>
+                <a href="#hotels" class="text-white text-decoration-none rounded-pill py-1 px-2 bg-primary border fw-bold">Explore Stays <img
+                    src="./image/arrow-icon.svg" alt=""></a>
               </div>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <section>
+    <section id="hotels" aria-labelledby="hotels-title">
       <div class="background-gradiant py-3">
         <div class="container">
           <div class="text-center">
             <p class="h3 fw-bold font-corinthia text-primary">Top Destinations</p>
-            <h2 class="display-6 fw-bold pb-2">Popular Hotels For Booking</h2>
+            <h2 id="hotels-title" class="display-6 fw-bold pb-2">Popular Hotels For Booking</h2>
           </div>
-          <div class="row row-cols-lg-3 row-gap-1">
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3" id="hotel-list">
             <div class="col">
-              <div class="card p-1 border border-white shadow-sm">
-                <img src="./image/white-bad-card.jpg" class="card-img-top" alt="white bad">
+              <article class="card hotel-card p-1 border border-white shadow-sm" data-venue="beach" data-location="Maldives" data-zip="20026" data-price="150" data-capacity="2">
+                <img src="./image/white-bad-card.jpg" class="card-img-top" alt="Bright white bedroom in a tropical beach resort" loading="lazy">
                 <div class="card-body">
-                  <p class="card-title h3">Some Amazing Title Here</p>
-                  <p class="card-text">Lorem ipsum dolor sit amet, alina adipisci elite. Egestas elementum enim netus
-                    amet
-                    turpis lectus.</p>
-                  <div class="d-flex gap-1 align-items-center">
-                    <p class="fw-semibold"><img src="./image/location-primary-icon.svg" class="me-1"
-                        alt="location icon">Museums</p>
-                    <p class="fw-semibold"><img src="./image/login-icon.svg" class="login-icon me-1" alt="login icon">12
-                      Person Capacity</p>
+                  <h3 class="card-title h3">Ocean Pearl Resort</h3>
+                  <p class="card-text">Unwind beside turquoise water at this welcoming island escape.</p>
+                  <div class="hotel-facts d-flex gap-2 align-items-center">
+                    <p class="fw-semibold"><img src="./image/location-primary-icon.svg" class="location-primary me-1" alt="">Maldives</p>
+                    <p class="fw-semibold"><img src="./image/guests-icon.svg" class="location-primary me-1" alt="">Up to 2 guests</p>
                   </div>
                   <div class="d-flex justify-content-between">
                     <div>
                       <span class="display-8 fw-bold headings-font-family">$150/</span>
                       <span>Per Night</span>
                     </div>
-                    <div class="bg-primary text-center rounded-circle circle-icon">
-                      <img src="./image/arrow-icon.svg" class="icon-size" alt="arrow icon">
-                    </div>
+                    <button class="hotel-action bg-primary text-center rounded-circle circle-icon" type="button" data-hotel="Ocean Pearl Resort" aria-label="Book Ocean Pearl Resort">
+                      <img src="./image/arrow-icon.svg" class="icon-size" alt="">
+                    </button>
                   </div>
                 </div>
-              </div>
+              </article>
             </div>
             <div class="col">
-              <div class="card p-1 border border-white shadow-sm">
-                <img src="./image/card-center.jpg" class="card-img-top" alt="white bad">
+              <article class="card hotel-card p-1 border border-white shadow-sm" data-venue="mountain" data-location="Swiss Alps" data-zip="3920" data-price="250" data-capacity="4">
+                <img src="./image/card-center.jpg" class="card-img-top" alt="A comfortable mountain lodge surrounded by alpine scenery" loading="lazy">
                 <div class="card-body">
-                  <p class="card-title h3">Some Amazing Title Here</p>
-                  <p class="card-text">Lorem ipsum dolor sit amet, alina adipisci elite. Egestas elementum enim netus
-                    amet
-                    turpis lectus.</p>
-                  <div class="d-flex gap-1 align-items-center">
-                    <p class="fw-semibold"><img src="./image/location-primary-icon.svg" class="location-primary me-1"
-                        alt="location icon">Museums</p>
-                    <p class="fw-semibold"><img src="./image/login-icon.svg" class="login-icon me-1" alt="login icon">12
-                      Person Capacity</p>
+                  <h3 class="card-title h3">Alpine Vista Lodge</h3>
+                  <p class="card-text">Wake up to crisp mountain air and trails just beyond your door.</p>
+                  <div class="hotel-facts d-flex gap-2 align-items-center">
+                    <p class="fw-semibold"><img src="./image/location-primary-icon.svg" class="location-primary me-1" alt="">Swiss Alps</p>
+                    <p class="fw-semibold"><img src="./image/guests-icon.svg" class="location-primary me-1" alt="">Up to 4 guests</p>
                   </div>
                   <div>
                     <div class="d-flex justify-content-between">
@@ -253,55 +237,49 @@
                         <span class="display-8 fw-bold headings-font-family">$250/</span>
                         <span>Per Night</span>
                       </div>
-                      <div class="bg-primary text-center rounded-circle circle-icon">
-                        <img src="./image/arrow-icon.svg" class="icon-size" alt="arrow icon">
-                      </div>
+                      <button class="hotel-action bg-primary text-center rounded-circle circle-icon" type="button" data-hotel="Alpine Vista Lodge" aria-label="Book Alpine Vista Lodge">
+                        <img src="./image/arrow-icon.svg" class="icon-size" alt="">
+                      </button>
                     </div>
                   </div>
                 </div>
-              </div>
+              </article>
             </div>
             <div class="col">
-              <div class="card p-1 border border-white shadow-sm">
-                <img src="./image/white-view.jpg" class="card-img-top" alt="white bad">
+              <article class="card hotel-card p-1 border border-white shadow-sm" data-venue="hotel" data-location="Bali" data-zip="80361" data-price="280" data-capacity="3">
+                <img src="./image/white-view.jpg" class="card-img-top" alt="A peaceful hotel stay with a scenic ocean view" loading="lazy">
                 <div class="card-body">
-                  <p class="card-title h3">Some Amazing Title Here</p>
-                  <p class="card-text">Lorem ipsum dolor sit amet, alina adipisci elite. Egestas elementum enim netus
-                    amet
-                    turpis lectus.</p>
-                  <div class="d-flex gap-1 align-items-center">
-                    <p class="fw-semibold"><img src="./image/location-primary-icon.svg" class="location-primary me-1"
-                        alt="location icon">Museums</p>
-                    <p class="fw-semibold"><img src="./image/login-icon.svg" class="login-icon me-1" alt="login icon">12
-                      Person Capacity</p>
+                  <h3 class="card-title h3">Bali Coast Retreat</h3>
+                  <p class="card-text">A relaxed hideaway with open-air rooms and a beautiful coastline.</p>
+                  <div class="hotel-facts d-flex gap-2 align-items-center">
+                    <p class="fw-semibold"><img src="./image/location-primary-icon.svg" class="location-primary me-1" alt="">Bali</p>
+                    <p class="fw-semibold"><img src="./image/guests-icon.svg" class="location-primary me-1" alt="">Up to 3 guests</p>
                   </div>
                   <div class="d-flex justify-content-between">
                     <div>
                       <span class="display-8 fw-bold headings-font-family">$280/</span>
                       <span>Per Night</span>
                     </div>
-                    <div class="bg-primary text-center rounded-circle circle-icon">
-                      <img src="./image/arrow-icon.svg" class="icon-size" alt="arrow icon">
-                    </div>
+                    <button class="hotel-action bg-primary text-center rounded-circle circle-icon" type="button" data-hotel="Bali Coast Retreat" aria-label="Book Bali Coast Retreat">
+                      <img src="./image/arrow-icon.svg" class="icon-size" alt="">
+                    </button>
                   </div>
                 </div>
-              </div>
+              </article>
             </div>
           </div>
-          <div class="col-12 d-flex justify-content-center">
-            <div class="d-flex shadow-lg p-1 justify-content-between rounded-pill mt-5 text-center px-2 gap-2">
-              <div>
-                <img src="./image/arrow-icon-primary.svg" class="primary-rotate-left" alt="arrow primary icon">
-              </div>
-              <div>
-                <img src="./image/arrow-icon-primary.svg" alt="arrow primary icon">
-              </div>
-            </div>
+          <div class="carousel-controls" aria-label="Reorder hotel listings">
+            <button type="button" data-rotate="previous" data-list="hotel-list" aria-label="Show previous stays">
+              <img src="./image/arrow-icon-primary.svg" class="primary-rotate-left" alt="">
+            </button>
+            <button type="button" data-rotate="next" data-list="hotel-list" aria-label="Show next stays">
+              <img src="./image/arrow-icon-primary.svg" alt="">
+            </button>
           </div>
         </div>
-      </div>
+      </div>     
     </section>
-    <section class="overflow-hidden">
+    <section class="overflow-hidden"> 
       <div class="container position-relative py-3">
         <div class="row row-cols-2 row-cols-lg-4 g-3">
           <div class="col">
@@ -354,13 +332,13 @@
         </div>
       </div>
     </section>
-    <section class="party-section background-gradiant">
+    <section id="party" class="party-section background-gradiant" aria-labelledby="party-title">
       <div class="overflow-hidden py-3">
         <div class="text-center mb-4">
           <p class="h3 fw-bold font-corinthia text-primary">Best Places For Your Party</p>
-          <h2 class="display-6 fw-bold">Place That Accommodates Your Guest</h2>
+          <h2 id="party-title" class="display-6 fw-bold">A Venue For Every Celebration</h2>
         </div>
-        <div class="row row-cols-2 row-cols-md-4 g-0 party-row row-gap-1">
+        <div class="row row-cols-2 row-cols-md-4 g-0 party-row row-gap-1" id="party-gallery">
           <div class="col">
             <img src="./image/wedding-table-image.svg" class="w-100 object-fit-cover party-img rounded-start-2" alt="Wedding table">
           </div>
@@ -374,23 +352,21 @@
             <img src="./image/cut-image.svg" class="w-100 object-fit-cover party-img" alt="Party setup">
           </div>
         </div>
-        <div class="d-flex justify-content-center">
-          <div class="d-flex shadow-lg p-1 justify-content-between rounded-pill mt-5 text-center px-2 gap-2">
-            <div>
-              <img src="./image/arrow-icon-primary.svg" class="primary-rotate-left" alt="arrow primary icon">
-            </div>
-            <div>
-              <img src="./image/arrow-icon-primary.svg" alt="arrow primary icon">
-            </div>
-          </div>
+        <div class="carousel-controls" aria-label="Reorder venue inspiration">
+          <button type="button" data-rotate="previous" data-list="party-gallery" aria-label="Show previous venue photos">
+            <img src="./image/arrow-icon-primary.svg" class="primary-rotate-left" alt="">
+          </button>
+          <button type="button" data-rotate="next" data-list="party-gallery" aria-label="Show next venue photos">
+            <img src="./image/arrow-icon-primary.svg" alt="">
+          </button>
         </div>
       </div>
     </section>
-    <section>
+    <section id="traveler-reviews" aria-labelledby="reviews-title">
       <div class="container position-relative py-3">
         <div class="text-center">
           <p class="fw-bold h3 text-primary font-corinthia">Testimonials</p>
-          <h2 class="display-6 fw-bold pb-5">What Our Traveler Say's</h2>
+          <h2 id="reviews-title" class="display-6 fw-bold pb-5">What Our Travelers Say</h2>
         </div>
         <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 row-gap-1">
           <div class="position-absolute gradiant-block-travels-say d-none d-md-block">
@@ -406,111 +382,96 @@
           </div>
           <div class="col">
             <h3>Tommy Murphy</h3>
-            <p class="fw-semibold pb-2">Global Directives Architect</p>
-            <p class="fw-semibold">Donec adipiscing tristique risus nec feugiat in. Ullamcorper morbi tincidunt ornare
-              massa eget egestas
-              purus viverra. Pharetra sit amet aliquam id diam maecenas ultricies mi eget. Aenean euismod elementum nisi
-              quis eleifend. Sit amet facilisis magna etiam tempor orci. Vitae et leo duis ut. Arcu cursus vitae congue
-              mauris.</p>
-            <div class="bg-primary text-center rounded-circle circle-icon">
-              <img src="./image/arrow-icon.svg" class="icon-size" alt="arrow icon">
-            </div>
+            <p class="fw-semibold pb-2">Traveler from California</p>
+            <p class="fw-semibold">“Travelsy made it easy to find a beautiful place that felt like us. The recommendations were thoughtful, the stay was wonderful, and every part of our trip felt special.”</p>
           </div>
         </div>
       </div>
     </section>
-    <section>
+    <section aria-label="Plan your next trip">
       <div class="container-fluid py-3">
         <div class="row">
           <div class="col">
             <div class="position-relative">
-              <img src="./image/water-fall.jpg" class="w-100 full-image-height object-fit-cover" alt="water fall">
-              <div>
-                <h2
-                  class="fw-bold display-6 position-absolute text-padding start-50 translate-middle text-white text-center w-100">
-                  Are You Ready To <br>
-                  Travel? Remember Us !!</h2>
-                <p class="fw-semibold position-absolute text-center start-50 top-50 translate-middle text-white w-100">
-                  Amet nisl purus in mollis nunc. Blandit libero volutpat sed cras ornare. In pellentesque massa <br>
-                  placerat duis ultricies lacus sed. Nisl suscipit adipiscing bibendum est ultricies integer quis
-                  auctor. <br>
-                  Id consectetur purus ut faucibus pulvinar elementum integer enim.</p>
-                <button type="button"
-                  class="rounded-pill py-1 px-2 position-absolute bg-white text-primary fw-bolder border text-center start-50 translate-middle waterfall-button">Book
-                  Now <img src="./image/arrow-icon-primary.svg" alt=""></button>
+              <img src="./image/water-fall.jpg" class="w-100 full-image-height object-fit-cover" alt="A waterfall surrounded by a lush green landscape" loading="lazy">
+              <div class="cta-overlay position-absolute top-50 start-50 translate-middle text-white text-center">
+                <h2 class="fw-bold display-6">Your Next Great Trip Starts Here</h2>
+                <p class="fw-semibold">Find a place you will love, make time for what matters and let us help with the details.</p>
+                <a href="#venue-search"
+                  class="rounded-pill py-1 px-3 bg-white text-primary text-decoration-none fw-bolder border waterfall-button">Book
+                  Now <img src="./image/arrow-icon-primary.svg" alt=""></a>
               </div>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <section class="overflow-hidden">
+    <section id="blog" class="overflow-hidden" aria-labelledby="blog-title">
       <div class="container position-relative pb-3">
         <div class="text-center">
           <p class="font-corinthia text-primary fw-bold h3">Latest News</p>
-          <h3 class="fw-bold display-6 pb-3">Read Latest Blogs</h3>
+          <h2 id="blog-title" class="fw-bold display-6 pb-3">Read Latest Blogs</h2>
         </div>
         <div class="row row-cols-1 row-cols-md-3 row-cols-lg-3 row-gap-1">
           <div class="col">
-            <div class="card border-white shadow-lg">
-              <img src="./image/sleep-boy.jpg" class="card-img-top w-100 rounded-top-2" alt="sleep boy">
+            <article class="card blog-card h-100 border-white shadow-lg">
+              <img src="./image/sleep-boy.jpg" class="card-img-top w-100 rounded-top-2" alt="A traveler resting during a peaceful getaway" loading="lazy">
               <div class="card-body">
                 <h3 class="card-title">Journeys Are Best Measured In New Friends</h3>
-                <p class="card-text">Lorem ipsum dolor sit amet, consect adipiscing elit. Ut elit tellus, luctus nec
-                  ullamcorper mattis pul leo.</p>
-                <h5 class="text-primary fw-bolder">Read More</h5>
+                <p class="card-text">The people you meet along the way can turn a good trip into a story you keep telling.</p>
+                <details><summary>Read More</summary><p class="mt-2">Say yes to a shared table, ask for a local recommendation and leave a little room in your plans for an unexpected conversation.</p></details>
               </div>
-            </div>
+            </article>
           </div>
           <div class="col">
-            <div class="card border-white shadow-lg">
-              <img src="./image/boolem-image.jpg" class="card-img-top w-100 rounded-top-2" alt="boolem image">
+            <article class="card blog-card h-100 border-white shadow-lg">
+              <img src="./image/boolem-image.jpg" class="card-img-top w-100 rounded-top-2" alt="A scenic destination waiting to be explored" loading="lazy">
               <div class="card-body">
                 <h3 class="card-title">A Lot Of Traveling Turns You Into A Storyteller</h3>
-                <p class="card-text">Lorem ipsum dolor sit amet, consect adipiscing elit. Ut elit tellus, luctus nec
-                  ullamcorper mattis pul leo.</p>
-                <h5 class="text-primary fw-bolder">Read More</h5>
+                <p class="card-text">Every new road, meal and view adds another favorite chapter to your travel story.</p>
+                <details><summary>Read More</summary><p class="mt-2">Keep a few notes, take the photograph and remember the small details. They are often the parts that bring a place back to life.</p></details>
               </div>
-            </div>
+            </article>
           </div>
           <div class="col">
             <div class="container-fluid gradiant-block-right d-none d-md-block position-absolute">
             </div>
-            <div class="card border-white shadow-lg">
-              <img src="./image/green-tree.svg" class="card-img-top w-100 rounded-top-2" alt="coconut tree image">
+            <article class="card blog-card h-100 border-white shadow-lg position-relative">
+              <img src="./image/green-tree.svg" class="card-img-top w-100 rounded-top-2" alt="Illustration of a green travel destination" loading="lazy">
               <div class="card-body">
-                <h3>Travel Makes One Modest And Opened To Ideas</h3>
-                <p class="card-text">Lorem ipsum dolor sit amet, consect adipiscing elit. Ut elit tellus, luctus nec
-                  ullamcorper mattis pul leo.</p>
-                <h5 class="text-primary fw-bolder">Read More</h5>
+                <h3>Travel Makes You Open To New Ideas</h3>
+                <p class="card-text">Seeing the world from another perspective is one of the best reasons to go.</p>
+                <details><summary>Read More</summary><p class="mt-2">Take your time, listen to the people who call a place home and come back with a little more curiosity than you left with.</p></details>
               </div>
-            </div>
+            </article>
           </div>
         </div>
       </div>
     </section>
-    <section>
+    <section id="newsletter" aria-labelledby="newsletter-title">
       <div class="container bg-primary rounded-4 position-relative z-1 overlap-spacing-primary">
         <div class="row row-cols-1 row-cols-md-2 row-cols-lg-2 p-2">
           <div class="col">
             <div>
               <div>
-                <h3 class="display-8 text-white w-100 text-nowrap">Subscribe for <br> Latest Newsletter</h3>
+                <h2 id="newsletter-title" class="display-8 text-white w-100 mb-0">Subscribe for<br>Latest Newsletter</h2>
               </div>
             </div>
           </div>
           <div class="col">
             <div class="row h-100 ">
-              <div class="d-flex justify-content-end align-items-center gap-2 py-1 pb-md-0">
+              <form id="newsletter-form" class="d-flex justify-content-end align-items-center gap-2 py-1 pb-md-0" novalidate>
+                <label class="visually-hidden" for="newsletter-email">Your email address</label>
                 <div class="col">
-                  <input type="email" placeholder="Your Email Address"
-                    class="border py-1 ps-1 w-100 bg-white rounded-pill search-control ">
+                  <input id="newsletter-email" name="email" type="email" placeholder="Your Email Address" autocomplete="email" required
+                    class="form-control border py-1 ps-2 w-100 bg-white rounded-pill search-control">
                 </div>
-                <div class="col">
-                  <button type="button"
+                <div class="col-auto">
+                  <button type="submit"
                     class="bg-white text-primary rounded-pill fw-bolder border py-1 px-2 primary-block-button">Subscribe</button>
                 </div>
-              </div>
+                <p id="newsletter-feedback" class="newsletter-feedback text-white small mb-0 position-absolute top-100 start-0" role="status" aria-live="polite"></p>
+              </form>
             </div>
           </div>
         </div>
@@ -521,11 +482,10 @@
     <div class="background-gradiant">
       <div class="container footer-space">
         <div class="row">
-          <div class="col">
+          <div class="col-12 col-sm-6 col-lg-3 mb-4 mb-lg-0">
             <div>
               <h2 class="text-primary fw-bold pb-2">Travel<span class="text-black">sy</span></h2>
-              <p class="text-medium-gray fw-semibold ">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-                eiusmod tempor.
+              <p class="text-medium-gray fw-semibold ">Thoughtful stays, inspiring destinations and friendly help for every step of your journey.
               </p>
             </div>
             <div class="gap-1 text-white d-flex justify-content-start">
@@ -539,65 +499,94 @@
                   src="./image/instgram-white.svg" class="tyt-icon" alt="instagram icon"></span>
             </div>
           </div>
-          <div class="col d-flex flex-column gap-1">
+          <div class="col-12 col-sm-6 col-lg-3 d-flex flex-column gap-1 mb-4 mb-lg-0">
             <h2 class="text-medium-black fw-medium pb-1">Quick Links</h2>
-            <a href="#" class="text-medium-gray text-decoration-none fw-semibold">Home</a>
-            <a href="#" class="text-medium-gray text-decoration-none fw-semibold">About Us</a>
-            <a href="#" class="text-medium-gray text-decoration-none fw-semibold">Host A Venue</a>
-            <a href="#" class="text-medium-gray text-decoration-none fw-semibold">Blog</a>
-            <a href="#" class="text-medium-gray text-decoration-none fw-semibold">Hotel</a>
-            <a href="#" class="text-medium-gray text-decoration-none fw-semibold">Contact Us</a>
+            <a href="#home" class="text-medium-gray text-decoration-none fw-semibold">Home</a>
+            <a href="#about" class="text-medium-gray text-decoration-none fw-semibold">About Us</a>
+            <a href="#party" class="text-medium-gray text-decoration-none fw-semibold">Host A Venue</a>
+            <a href="#blog" class="text-medium-gray text-decoration-none fw-semibold">Blog</a>
+            <a href="#hotels" class="text-medium-gray text-decoration-none fw-semibold">Hotel</a>
+            <a href="#contact" class="text-medium-gray text-decoration-none fw-semibold">Contact Us</a>
           </div>
-          <div class="col text-medium-black">
+          <div class="col-12 col-sm-6 col-lg-3 text-medium-black mb-4 mb-lg-0">
             <h2 class="text-medium-black fw-medium pb-1">Get In Touch</h2>
             <div class="mb-2 d-flex align-items-start">
               <span class="bg-primary text-center rounded-circle border-white circle-icon me-1"><img
-                  src="./image/call-icon.svg" class="icon-size" alt="instagram icon"></span>
-              <span class="text-medium-gray fw-semibold">+1 12345 67890</span>
+                  src="./image/call-icon.svg" class="icon-size" alt=""></span>
+              <a class="text-medium-gray text-decoration-none fw-semibold" href="tel:+11234567890">+1 12345 67890</a>
             </div>
             <div class="mb-2 d-flex align-items-start">
               <span class="bg-primary text-center rounded-circle border-white circle-icon me-1"><img
-                  src="./image/email-icon.svg" class="icon-size" alt="instagram icon"></span>
-              <span class="text-medium-gray fw-semibold">example@gmail.com</span>
+                  src="./image/email-icon.svg" class="icon-size" alt=""></span>
+              <a class="text-medium-gray text-decoration-none fw-semibold" href="mailto:example@gmail.com">example@gmail.com</a>
             </div>
             <div class="mb-2 d-flex align-items-start">
               <span class="bg-primary text-center rounded-circle border-white circle-icon me-1 flex-shrink-0"><img
-                  src="./image/location-white.svg" alt="instagram icon"></span>
+                  src="./image/location-white.svg" alt=""></span>
               <span class="text-medium-gray d-flex align-items-center fw-semibold">1014 N Main St, Miami, Oklahoma,
                 74354,
                 United
                 States</span>
             </div>
           </div>
-          <div class="col ">
+          <div class="col-12 col-sm-6 col-lg-3">
             <h2 class="text-medium-black pb-1">Follow Us On @instagram</h2>
             <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 row-gap-1 gx-1">
               <div class="col">
-                <img src="./image/driving-road.jpg" class="w-100 object-fit-cover" alt="driving road">
+                <img src="./image/driving-road.jpg" class="w-100 object-fit-cover" alt="Winding road through the mountains" loading="lazy">
               </div>
               <div class="col">
-                <img src="./image/flight-human.jpg" class="w-100 object-fit-cover" alt="flight human">
+                <img src="./image/flight-human.jpg" class="w-100 object-fit-cover" alt="Traveler looking out from an airplane" loading="lazy">
               </div>
               <div class="col">
-                <img src="./image/trip-human.jpg" class="w-100 object-fit-cover" alt="trip human">
+                <img src="./image/trip-human.jpg" class="w-100 object-fit-cover" alt="Traveler exploring a destination" loading="lazy">
               </div>
               <div class="col">
-                <img src="./image/swing-pool.jpg" class="w-100 object-fit-cover" alt="swing pool">
+                <img src="./image/swing-pool.jpg" class="w-100 object-fit-cover" alt="A quiet resort pool" loading="lazy">
               </div>
               <div class="col">
-                <img src="./image/coconut-tree.jpg" class="w-100 h-50 object-fit-cover" alt="coconut tree">
+                <img src="./image/coconut-tree.jpg" class="w-100 object-fit-cover" alt="Palm trees at a tropical stay" loading="lazy">
               </div>
               <div class="col">
-                <img src="./image/bad.jpg" class="w-100 object-fit-cover" alt="bad image">
+                <img src="./image/bad.jpg" class="w-100 object-fit-cover" alt="A welcoming hotel room" loading="lazy">
               </div>
             </div>
           </div>
         </div>
       </div>
     </div>
-    <div class="text-center bg-primary pt-1 pb-1">
-      <span class="text-white">© 2023 All rights reserved</span>
+    <div id="contact" class="text-center bg-primary pt-1 pb-1">
+      <span class="text-white">© 2026 Travelsy. All rights reserved.</span>
     </div>
   </footer>
+  <dialog class="booking-dialog" id="booking-dialog" aria-labelledby="booking-title">
+    <button class="dialog-close" type="button" aria-label="Close booking form">×</button>
+    <div id="booking-content">
+      <h2 id="booking-title" class="h3 fw-bold">Plan your stay</h2>
+      <p id="selected-hotel" class="text-medium-gray"></p>
+      <form id="booking-form">
+        <label for="booking-arrival">Check-in
+          <input id="booking-arrival" name="arrival" type="date" required>
+        </label>
+        <label for="booking-departure">Check-out
+          <input id="booking-departure" name="departure" type="date" required>
+        </label>
+        <label for="booking-guests">Guests
+          <select id="booking-guests" name="guests">
+            <option value="1">1 guest</option>
+            <option value="2" selected>2 guests</option>
+            <option value="3">3 guests</option>
+            <option value="4">4 guests</option>
+          </select>
+        </label>
+        <button class="btn btn-primary text-white rounded-pill fw-bold" type="submit">Request Booking</button>
+      </form>
+    </div>
+    <div id="booking-confirmation" class="booking-confirmation" hidden role="status" aria-live="polite">
+      <h2 class="h3 fw-bold">Your stay is on the list!</h2>
+      <p></p>
+      <button class="btn btn-primary text-white rounded-pill fw-bold" type="button" data-close-booking>Continue Exploring</button>
+    </div>
+  </dialog>
 </body>
 </html>
