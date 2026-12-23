@@ -44,6 +44,8 @@ html, body { overflow-x: clip; }
 .box-left-right-padding { padding-left: 75px; }
 .overlap-spacing-primary { transform: translateY(50%); }
 .footer-space { padding-top: 150px; padding-bottom: 48px; }
+.newsletter-container { width: calc(100% - 1.5rem); }
+.newsletter-row { --bs-gutter-x: 0; margin-inline: 0; padding: clamp(1rem, 3vw, 2rem); }
 
 .hotel-card { height: 100%; }
 .hotel-card > .card-img-top, .blog-card > .card-img-top { aspect-ratio: 4 / 3; object-fit: cover; }
